@@ -1,0 +1,17 @@
+# NetBeans private configuration
+nbproject/private/
+
+# Build output
+build/
+dist/
+
+# Compiled Java files
+*.class
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
